@@ -1,17 +1,78 @@
-# 💫 About Me:
-Hi! I’m Mustan, a Cybersecurity student at FAST NUCES, Islamabad, passionate about ethical hacking, security engineering, and building secure systems.<br>I also work with PERN stack development and have strong foundations in Machine Learning for security and automation.<br><br>🔒 Cybersecurity Interests<br><br>Penetration Testing<br><br>Cryptography<br><br>Computer Networks<br><br>Digital Forensics<br><br>IDS/IPS (Snort), Wireshark<br><br>Virtualization Labs (Kali, Ubuntu, pfSense)<br><br>💻 Development & ML Skills<br><br>PERN Stack (PostgreSQL, Express, React, Node.js)<br><br>Python Scripting & Automation<br><br>Machine Learning: classification, model training, feature engineering<br><br>Working with ML in cybersecurity (malware detection, anomaly detection)<br><br>🚀 Currently Working On<br><br>Building cybersecurity lab environments<br><br>Developing security-focused ML tools<br><br>Improving full-stack development skills<br><br>Practicing advanced pentesting techniques
+# Hi, I’m Mustan Sir Hussain 👋
 
+### Cybersecurity Graduate | SOC, SIEM & Incident Response | Secure Development
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mustan-sir-hussain-232b03237) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@mshrhussain243) 
+I hold a BS in Cybersecurity from FAST NUCES, Islamabad (2026). I like building security labs and tools: monitoring endpoints, investigating alerts, writing detection rules and developing secure web applications.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![CrateDB](https://img.shields.io/badge/CrateDB-009DC7?style=for-the-badge&logo=CrateDB&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Mustan-Fast&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Mustan-Fast&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Mustan-Fast&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+🎯 **Open to:** SOC Analyst, Security Engineering and Application Security roles
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mustan-sir-hussain-232b03237)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mshrhussain243)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mustansirhussain1764@gmail.com)
 
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured Projects
+
+### 🛡️ [CodeGuard-AI](https://github.com/Mustan-Fast/CodeGuard-AI)
+AI-powered security analysis platform for SDLC compliance: multi-language vulnerability detection, automated code fixing, threat modeling (STRIDE, PASTA, DREAD) and security reports.
+
+### 📊 Enterprise SOC & SIEM Monitoring Lab
+Wazuh-based SOC monitoring Windows and Linux endpoints, with custom detection rules, file integrity monitoring, privilege escalation and persistence detection, and alert triage using MITRE ATT&CK.
+`Wazuh` `Ubuntu` `Windows 10` `MITRE ATT&CK`
+
+### 🌐 Distributed DDoS Detection & Blocking Framework
+Entropy-based traffic analysis with Random Forest classification, MPI parallel processing and automated firewall rules (RTBH and rate limiting).
+`Python` `C` `MPI` `Machine Learning` `iptables`
+
+### 🔍 [Network Scanner](https://github.com/Mustan-Fast/NetworkScanner)
+Linux GUI tool for host discovery, OS detection and multiple network scanning techniques.
+`Python` `Scapy` `Tkinter`
+
+### 🏢 Enterprise Network Design
+19 routers and 11 networks with VLSM, OSPF, EIGRP, RIP, route redistribution, DHCP, NAT, ACLs, and email and web servers.
+`Cisco Packet Tracer`
+
+### 🔐 [PHP Login System](https://github.com/Mustan-Fast/LoginSytem_PHP)
+User registration and login backed by MySQL.
+`PHP` `MySQL`
+
+---
+
+## 💼 Experience
+
+**Intern, Protect Lab NUCES** (June 2025 – Aug 2025)
+- Architected a MERN static code analysis app integrating Semgrep, Bandit, ESLint, Cppcheck and Flawfinder with a CodeMirror editor.
+- Implemented JWT authentication, bcrypt password hashing, MongoDB session storage and CORS-configured APIs.
+
+---
+
+## 🧰 Skills
+
+| Area | Tools & Knowledge |
+|---|---|
+| **Security Operations** | SIEM monitoring, alert triage, incident response, log analysis, threat intelligence, phishing analysis |
+| **SIEM & Network Security** | Splunk, Wazuh, Suricata, Snort, Wireshark, pfSense, OPNsense |
+| **Offensive Security** | Burp Suite, Metasploit, Nmap, Gobuster, Hashcat, John the Ripper |
+| **Forensics & Reverse Engineering** | Autopsy, Sleuth Kit, FTK Imager, IDA Pro, YARA, FLOSS, CFF Explorer |
+| **Frameworks** | MITRE ATT&CK, Cyber Kill Chain, NIST CSF, Zero Trust |
+| **Networking** | TCP/IP, DNS, DHCP, HTTP/S, TLS, VPN, IPsec, firewalls |
+
+### 💻 Development
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=white)
+
+---
+
+⭐ Thanks for visiting. Feel free to connect about security roles or collaboration.
